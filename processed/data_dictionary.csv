@@ -1,0 +1,48 @@
+group,variable,description,unit,category,role,reason
+W,alt,Flight altitude,ft,Flight condition,model input,Operating regime; needed to separate regime from degradation
+W,Mach,Flight Mach number,-,Flight condition,model input,Operating regime; needed to separate regime from degradation
+W,TRA,Throttle-resolver angle,%,Flight condition,model input,Operating regime; needed to separate regime from degradation
+W,T2,Total temperature at fan inlet,°R,Flight condition,model input,Operating regime; needed to separate regime from degradation
+X_s,T24,Total temperature at LPC outlet,°R,Measured sensor,model input,Available on a real engine
+X_s,T30,Total temperature at HPC outlet,°R,Measured sensor,model input,Available on a real engine
+X_s,T48,Total temperature at HPT outlet,°R,Measured sensor,model input,Available on a real engine
+X_s,T50,Total temperature at LPT outlet,°R,Measured sensor,model input,Available on a real engine
+X_s,P15,Total pressure in bypass duct,psia,Measured sensor,model input,Available on a real engine
+X_s,P2,Total pressure at fan inlet,psia,Measured sensor,model input,Available on a real engine
+X_s,P21,Total pressure at fan outlet,psia,Measured sensor,model input,Available on a real engine
+X_s,P24,Total pressure at LPC outlet,psia,Measured sensor,model input,Available on a real engine
+X_s,Ps30,Static pressure at HPC outlet,psia,Measured sensor,model input,Available on a real engine
+X_s,P40,Total pressure at burner outlet,psia,Measured sensor,model input,Available on a real engine
+X_s,P50,Total pressure at LPT outlet,psia,Measured sensor,model input,Available on a real engine
+X_s,Nf,Physical fan speed,rpm,Measured sensor,model input,Available on a real engine
+X_s,Nc,Physical core speed,rpm,Measured sensor,model input,Available on a real engine
+X_s,Wf,Fuel flow,pps,Measured sensor,model input,Available on a real engine
+X_v,T40,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,P30,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,P45,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,W21,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,W22,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,W25,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,W31,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,W32,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,W48,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,W50,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,SmFan,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,SmLPC,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,SmHPC,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+X_v,phi,see dataset documentation,-,Virtual sensor,not used,"Model-derived, not measurable on a real engine"
+T,fan_eff_mod,fan efficiency modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,fan_flow_mod,fan flow modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,LPC_eff_mod,LPC efficiency modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,LPC_flow_mod,LPC flow modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,HPC_eff_mod,HPC efficiency modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,HPC_flow_mod,HPC flow modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,HPT_eff_mod,HPT efficiency modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,HPT_flow_mod,HPT flow modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,LPT_eff_mod,LPT efficiency modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+T,LPT_flow_mod,LPT flow modifier (1 = healthy),-,Health parameter,not used,Simulator ground truth; would leak the degradation label
+A,unit,Engine unit number,-,Auxiliary,metadata,"Used for splitting and windowing only, never as a feature"
+A,cycle,Flight cycle number,-,Auxiliary,metadata,"Used for splitting and windowing only, never as a feature"
+A,Fc,"Flight class (1 short, 2 medium, 3 long)",-,Auxiliary,metadata,"Used for splitting and windowing only, never as a feature"
+A,hs,Health state,-,Auxiliary,metadata,"Used for splitting and windowing only, never as a feature"
+Y,RUL,Remaining useful life,flight cycles,Label,target,Prediction target

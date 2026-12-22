@@ -1,0 +1,92 @@
+{
+  "seed": 42,
+  "downsample_factor": 10,
+  "window_length": 50,
+  "stride": 3,
+  "n_features": 18,
+  "features": [
+    "alt",
+    "Mach",
+    "TRA",
+    "T2",
+    "T24",
+    "T30",
+    "T48",
+    "T50",
+    "P15",
+    "P2",
+    "P21",
+    "P24",
+    "Ps30",
+    "P40",
+    "P50",
+    "Nf",
+    "Nc",
+    "Wf"
+  ],
+  "splits": {
+    "DS02": {
+      "train": [
+        2,
+        5,
+        10,
+        16
+      ],
+      "val": [
+        18,
+        20
+      ],
+      "test_in": [
+        11
+      ],
+      "test_cross": [
+        14,
+        15
+      ]
+    },
+    "DS03": {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "val": [
+        7,
+        9
+      ],
+      "test_in": [
+        12,
+        14,
+        15
+      ],
+      "zeroshot_fc3": [
+        6,
+        8,
+        10,
+        11,
+        13
+      ]
+    }
+  },
+  "windows": {
+    "DS02_train": 115269,
+    "DS02_val": 53129,
+    "DS02_test_in": 21184,
+    "DS02_test_cross": 17411,
+    "DS03_train": 77061,
+    "DS03_val": 32866,
+    "DS03_test_in": 41877,
+    "DS03_zeroshot_fc3": 158135
+  },
+  "total_windows": 516932,
+  "peak_ram_GB": 1.39,
+  "python": "3.10.11",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "h5py": "3.14.0",
+    "matplotlib": "3.10.9"
+  }
+}

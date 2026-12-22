@@ -1,0 +1,5 @@
+dataset,split,rows,units,NaN,Inf,duplicate_rows,constant_cols,blocks_contiguous,cycles_consecutive,RUL_min,RUL_increases
+DS02,dev,5263447,6,0,0,0,[],True,True,0.0,0
+DS02,test,1253743,3,0,0,0,[],True,True,0.0,0
+DS03,dev,5571277,9,0,0,0,[],True,True,0.0,0
+DS03,test,4251560,6,0,0,0,[],True,True,0.0,0

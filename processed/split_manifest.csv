@@ -1,0 +1,9 @@
+dataset,split,units,official_partition,Fc,samples_0.1Hz
+DS02,train,"[2, 5, 10, 16]",['dev'],[3],360608
+DS02,val,"[18, 20]",['dev'],[3],165950
+DS02,test_in,[11],['test'],[3],66381
+DS02,test_cross,"[14, 15]",['test'],"[1, 2]",59098
+DS03,train,"[1, 2, 3, 4, 5]",['dev'],"[1, 2]",248717
+DS03,val,"[7, 9]",['dev'],"[1, 2]",106468
+DS03,test_in,"[12, 14, 15]",['test'],"[1, 2]",136996
+DS03,zeroshot_fc3,"[6, 8, 10, 11, 13]","['dev', 'test']",[3],490543
